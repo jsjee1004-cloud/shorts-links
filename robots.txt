@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jsjee1004-cloud.github.io/shorts-links/sitemap.xml
