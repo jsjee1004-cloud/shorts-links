@@ -9,6 +9,21 @@
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 쿠팡에서 최종 가격을 확인해 주세요.",
   "items": [
     {
+      "id": "2026-12-09-am-zespa-heatpad",
+      "date": "2026-12-09",
+      "category": "생활가전",
+      "product": "제스파 국내제조 전기 온열 찜질기 SHP6751 블랙스트라이프",
+      "coupangUrl": "https://link.coupang.com/a/jkjOsOCeTQ",
+      "youtubeUrl": "https://youtube.com/shorts/dfO_B99bHxE",
+      "time": "08:25",
+      "brand": "제스파",
+      "originalPrice": 110000,
+      "price": 30900,
+      "discount": 71,
+      "wowPrice": 11400,
+      "hook": "허리 아플 때 이거 깔고 누웠더니"
+    },
+    {
       "id": "2026-12-08-eve-shinil-heater",
       "date": "2026-12-08",
       "category": "생활가전",
