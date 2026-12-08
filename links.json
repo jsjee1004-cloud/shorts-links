@@ -5,9 +5,24 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-08T13:00:00+09:00",
+  "updatedAt": "2026-12-08T19:20:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 쿠팡에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-08-eve-shinil-heater",
+      "date": "2026-12-08",
+      "category": "생활가전",
+      "product": "신일 전기 석영관 히터 SEH-W800S 화이트",
+      "coupangUrl": "https://link.coupang.com/a/jjp8H4htXU",
+      "youtubeUrl": "https://youtube.com/shorts/vDruK3gyQcg",
+      "time": "19:15",
+      "brand": "신일",
+      "originalPrice": 25000,
+      "price": 14900,
+      "discount": 40,
+      "wowPrice": null,
+      "hook": "사무실 발이 시려서 1만 5천 원짜리 놨더니"
+    },
     {
       "id": "2026-12-08-pm-steam-cleaner",
       "date": "2026-12-08",
