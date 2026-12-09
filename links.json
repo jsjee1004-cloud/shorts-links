@@ -9,6 +9,21 @@
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 쿠팡에서 최종 가격을 확인해 주세요.",
   "items": [
     {
+      "id": "2026-12-10-am-homet-bathheater",
+      "date": "2026-12-10",
+      "category": "생활가전",
+      "product": "홈플래닛 욕실 걸이식 온풍기 NDQ2561",
+      "coupangUrl": "https://link.coupang.com/a/jlYaeGq6HA",
+      "youtubeUrl": "https://youtube.com/shorts/wMIw0cCCuVY",
+      "time": "07:57",
+      "brand": "홈플래닛",
+      "originalPrice": 39990,
+      "price": 31990,
+      "discount": 20,
+      "wowPrice": null,
+      "hook": "겨울에 씻고 나오기 무서웠는데 이거 걸었더니"
+    },
+    {
       "id": "2026-12-09-pm-iriver-usbcushion",
       "date": "2026-12-09",
       "category": "생활가전",
