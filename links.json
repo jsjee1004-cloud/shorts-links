@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-12T18:58:00+09:00",
+  "updatedAt": "2026-12-13T07:46:30+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-13-am-philips-handblender",
+      "date": "2026-12-13",
+      "category": "주방",
+      "product": "필립스 데일리 핸드블렌더 HR2534/90",
+      "coupangUrl": "https://link.coupang.com/a/jqXaFdQ4tg",
+      "youtubeUrl": "https://youtube.com/shorts/TnDQng4CNJ0",
+      "time": "07:56",
+      "brand": "필립스",
+      "originalPrice": 75000,
+      "price": 48500,
+      "discount": 35,
+      "wowPrice": null,
+      "hook": "아침 죽 3분이면 끝나는 48,500원 핸드블렌더",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-12-eve-eggcooker",
       "date": "2026-12-12",
