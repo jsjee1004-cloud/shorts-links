@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-12T13:50:00+09:00",
+  "updatedAt": "2026-12-12T18:58:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-12-eve-eggcooker",
+      "date": "2026-12-12",
+      "category": "주방",
+      "product": "Bear 올스텐 다용도 7구 계란찜기, 2단",
+      "coupangUrl": "https://link.coupang.com/a/jp3eHBWuLQ",
+      "youtubeUrl": "https://youtube.com/shorts/gBk3jvsImj0",
+      "time": "18:56",
+      "brand": "Bear",
+      "originalPrice": 56200,
+      "price": 32650,
+      "discount": 41,
+      "wowPrice": null,
+      "hook": "계란 삶다 깜빡한 사람 이제 타이머 안 봐도 됨",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-12-pm-warmerbox",
       "date": "2026-12-12",
