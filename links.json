@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-12T09:50:00+09:00",
+  "updatedAt": "2026-12-12T13:50:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-12-pm-warmerbox",
+      "date": "2026-12-12",
+      "category": "생활가전",
+      "product": "듀플렉스 접이식 워머박스 파티션히터, DP-PH70X",
+      "coupangUrl": "https://link.coupang.com/a/jpDp7fZ14e",
+      "youtubeUrl": "https://youtube.com/shorts/-PA4Y-AoFko",
+      "time": "13:47",
+      "brand": "듀플렉스",
+      "originalPrice": 146000,
+      "price": 37800,
+      "discount": 74,
+      "wowPrice": null,
+      "hook": "양말 두 켤 신고 살던 발이 이거 하나로 끝났음",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-12-toss-tangerine",
       "date": "2026-12-12",
