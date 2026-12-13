@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-13T17:28:00+09:00",
+  "updatedAt": "2026-12-14T06:45:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-14-am-medicream",
+      "date": "2026-12-14",
+      "category": "뷰티",
+      "product": "미라클뮤즈 아하바하메디크림 35g",
+      "coupangUrl": "https://naver.me/xwoAkPJF",
+      "youtubeUrl": "https://youtube.com/shorts/TfAEBs4LeaU",
+      "time": "06:44",
+      "brand": "미라클뮤즈",
+      "originalPrice": 149800,
+      "price": 28900,
+      "discount": 80,
+      "wowPrice": null,
+      "hook": "28,900원 크림, 80% 할인인데 성분이 이렇습니다",
+      "store": "네이버 쇼핑"
+    },
     {
       "id": "2026-12-13-eve-dryingrack",
       "date": "2026-12-13",

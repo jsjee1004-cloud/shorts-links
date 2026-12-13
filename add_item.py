@@ -31,8 +31,8 @@ DATA = HERE / "links.json"
 
 REQUIRED = ["id", "date", "category", "product", "coupangUrl", "youtubeUrl"]
 OPTIONAL = ["time", "brand", "originalPrice", "price", "discount", "wowPrice", "hook", "store"]
-CATEGORIES = ["생활가전", "주방", "건강", "가구", "식품"]
-PARTNERS = ["link.coupang.com", "toss.shopping"]
+CATEGORIES = ["생활가전", "주방", "건강", "가구", "식품", "뷰티"]
+PARTNERS = ["link.coupang.com", "toss.shopping", "naver.me"]
 
 
 def load():
@@ -58,7 +58,7 @@ def validate(item, data):
     if item.get("category") and item["category"] not in CATEGORIES:
         problems.append(f"category 는 {CATEGORIES} 중 하나여야 함: {item['category']}")
     if item.get("coupangUrl") and not any(p in item["coupangUrl"] for p in PARTNERS):
-        problems.append("coupangUrl 은 link.coupang.com 또는 toss.shopping 링크여야 함")
+        problems.append("coupangUrl 은 link.coupang.com 또는 toss.shopping 또는 naver.me 링크여야 함")
     if item.get("youtubeUrl") and "youtu" not in item["youtubeUrl"]:
         problems.append("youtubeUrl 이 유튜브 주소가 아님")
     for key in ("originalPrice", "price", "wowPrice"):
