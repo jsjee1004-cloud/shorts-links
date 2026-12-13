@@ -9,6 +9,22 @@
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
     {
+      "id": "2026-12-14-cepolab",
+      "date": "2026-12-14",
+      "category": "뷰티",
+      "product": "세포랩 바이오제닉 에센스 오리지널 90% 155ml 2개입 기획세트",
+      "coupangUrl": "https://naver.me/IDk7BCcf",
+      "youtubeUrl": "https://youtube.com/shorts/ZTymuT5Ppes",
+      "time": "07:35",
+      "brand": "세포랩",
+      "originalPrice": 258000,
+      "price": 154450,
+      "discount": 40,
+      "wowPrice": null,
+      "hook": "크리스마스 선물로 고른 에센스 2병, 154,450원인데 성분이 다섯 가지",
+      "store": "네이버 쇼핑"
+    },
+    {
       "id": "2026-12-14-am-medicream",
       "date": "2026-12-14",
       "category": "뷰티",
