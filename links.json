@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-14T07:32:00+09:00",
+  "updatedAt": "2026-12-14T08:00:40+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-14-chicken",
+      "date": "2026-12-14",
+      "category": "식품",
+      "product": "소소락 시그니처 순살치킨 950g×2팩",
+      "coupangUrl": "https://toss.shopping/_m/xVGp1KWx",
+      "youtubeUrl": "https://youtube.com/shorts/1jTpGRlHzXE",
+      "time": "07:55",
+      "brand": "소소락",
+      "originalPrice": 35200,
+      "price": 14800,
+      "discount": 57,
+      "wowPrice": null,
+      "hook": "순살치킨 1.9kg 사뒀더니 12분 만에 끝났음",
+      "store": "토스쇼핑"
+    },
     {
       "id": "2026-12-14-cepolab",
       "date": "2026-12-14",
