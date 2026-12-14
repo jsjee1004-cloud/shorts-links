@@ -9,6 +9,22 @@
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
     {
+      "id": "2026-12-15-am-tumbler",
+      "date": "2026-12-15",
+      "category": "주방",
+      "product": "테팔 316 스텐 이지 오픈 루프 텀블러 450ml 그린",
+      "coupangUrl": "https://link.coupang.com/a/juhecmry2u",
+      "youtubeUrl": "https://youtube.com/shorts/I02G4o_t9zg",
+      "time": "08:00",
+      "brand": "테팔",
+      "originalPrice": 58200,
+      "price": 22100,
+      "discount": 62,
+      "wowPrice": null,
+      "hook": "커피 10분이면 미지근, 22,100원 텀블러로 정리했습니다",
+      "store": "쿠팡"
+    },
+    {
       "id": "2026-12-14-am-ricetub",
       "date": "2026-12-14",
       "category": "주방",
