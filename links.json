@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-16T10:58:00+09:00",
+  "updatedAt": "2026-12-17T07:31:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-17-homeblin",
+      "date": "2026-12-17",
+      "category": "생활가전",
+      "product": "홈블린 대용량 자동 클리너 변기세정제 (위생줄 포함) B144, 320g, 4개",
+      "coupangUrl": "https://link.coupang.com/a/jwmi7klt00",
+      "youtubeUrl": "https://youtube.com/shorts/HpW7hjVRDAA",
+      "time": "07:31",
+      "brand": "홈블린",
+      "originalPrice": null,
+      "price": 6900,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "4개 6,900원, 변기 청소 한 달에 한 번 하던 집에 생긴 일",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-16-am-kettle",
       "date": "2026-12-16",
