@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-14T08:00:40+09:00",
+  "updatedAt": "2026-12-16T10:58:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-16-am-kettle",
+      "date": "2026-12-16",
+      "category": "주방",
+      "product": "테팔 디스플레이 디지털 전기포트 KO8528KR 1L",
+      "coupangUrl": "https://link.coupang.com/a/jv04PixO0G",
+      "youtubeUrl": "https://youtube.com/shorts/GVOHr7g8xzk",
+      "time": "10:55",
+      "brand": "테팔",
+      "originalPrice": 119000,
+      "price": 41500,
+      "discount": 65,
+      "wowPrice": null,
+      "hook": "정가 11만 9천원 전기포트가 41,500원이었음 ㄷㄷ",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-15-am-tumbler",
       "date": "2026-12-15",
