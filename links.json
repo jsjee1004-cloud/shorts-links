@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-17T13:05:00+09:00",
+  "updatedAt": "2026-12-18T08:05:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-18-am-vest",
+      "date": "2026-12-18",
+      "category": "생활가전",
+      "product": "LANGDOO 26구역 발열조끼 남녀공용 4구역 독립제어 3단계 온도조절 USB/DC 겸용",
+      "coupangUrl": "https://link.coupang.com/a/jzfIipPQSi",
+      "youtubeUrl": "https://youtube.com/shorts/2ActlNX1u_U",
+      "time": "08:05",
+      "brand": "LANGDOO",
+      "originalPrice": 173900,
+      "price": 29800,
+      "discount": 83,
+      "wowPrice": null,
+      "hook": "출근길엔 춥고 사무실에선 덥던 사람, 29,800원 발열조끼 껴입었더니",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-17-homeblin",
       "date": "2026-12-17",
