@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-18T18:28:00+09:00",
+  "updatedAt": "2026-12-19T09:31:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-19-nutrik-burningcut",
+      "date": "2026-12-19",
+      "category": "건강",
+      "product": "뉴트리케이 파라다이스 그레인 버닝컷 6파라돌, 1박스, 60정",
+      "coupangUrl": "https://link.coupang.com/a/jAWYbIU512",
+      "youtubeUrl": "https://youtube.com/shorts/bvas16ojeNc",
+      "time": "09:20",
+      "brand": "뉴트리케이",
+      "originalPrice": null,
+      "price": 24940,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "연말 회식 다음 날 아침, 24,940원 한 상자 챙겼습니다",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-18-comet-gloves",
       "date": "2026-12-18",
