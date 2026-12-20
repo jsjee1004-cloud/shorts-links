@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-20T18:20:00+09:00",
+  "updatedAt": "2026-12-20T18:58:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-20-gnm-coq10",
+      "date": "2026-12-20",
+      "category": "건강",
+      "product": "GNM 코엔자임Q10 비타민 미네랄 10종 / 코큐텐, 120정, 1개",
+      "coupangUrl": "https://link.coupang.com/a/jDitJnLRbo",
+      "youtubeUrl": "https://youtube.com/shorts/JjlxEMhBbZQ",
+      "time": "18:50",
+      "brand": "GNM",
+      "originalPrice": null,
+      "price": 29800,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "과장님, 연말 야근에 지쳤어요? 29,800원 코큐텐 루틴",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-20-scenthu-melatonin",
       "date": "2026-12-20",
