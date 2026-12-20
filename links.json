@@ -5,7 +5,7 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-20T18:11:00+09:00",
+  "updatedAt": "2026-12-20T18:20:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
     {
@@ -23,6 +23,22 @@
       "wowPrice": null,
       "hook": "과장님, 어제 또 못 잤어요? 17,900원 멜라토닌 밤 루틴",
       "store": "쿠팡"
+    },
+    {
+      "id": "2026-12-20-modubom-hairtint",
+      "date": "2026-12-20",
+      "category": "뷰티",
+      "product": "모두봄 올데이 헤어틴트 새치커버스틱 헤어마스카라 흰머리커버 7g",
+      "coupangUrl": "https://naver.me/5LQ2fz5s",
+      "youtubeUrl": "https://youtube.com/shorts/86WexTpCm30",
+      "time": "18:00",
+      "brand": "모두봄",
+      "originalPrice": 21000,
+      "price": 16800,
+      "discount": 20,
+      "wowPrice": null,
+      "hook": "어? 선배 옆머리 갑자기 하얘졌어요? 3번 쓱쓱 16,800원 새치커버",
+      "store": "네이버 쇼핑"
     },
     {
       "id": "2026-12-19-obge-foundation",
