@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-20T18:58:00+09:00",
+  "updatedAt": "2026-12-21T13:19:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-21-hanil-pad",
+      "date": "2026-12-21",
+      "category": "생활가전",
+      "product": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, M (100×180cm)",
+      "coupangUrl": "https://link.coupang.com/a/jEgCqmkuD6",
+      "youtubeUrl": "https://youtube.com/shorts/HEQVhv07xjQ",
+      "time": "13:04",
+      "brand": "한일의료기",
+      "originalPrice": null,
+      "price": 27900,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "밤마다 난방비 걱정? 27,900원 탄소열선 전기요로 해결",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-20-gnm-coq10",
       "date": "2026-12-20",
