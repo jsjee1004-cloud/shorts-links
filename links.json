@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-21T16:23:00+09:00",
+  "updatedAt": "2026-12-22T08:07:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-22-samlip-hoppang",
+      "date": "2026-12-22",
+      "category": "식품",
+      "product": "삼립호빵 발효미종 생생야채 호빵, 95g, 4개입, 1개",
+      "coupangUrl": "https://link.coupang.com/a/jFatMRui04",
+      "youtubeUrl": "https://youtube.com/shorts/1eN8UFlK704",
+      "time": "08:02",
+      "brand": "삼립",
+      "originalPrice": null,
+      "price": 5000,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "또 야근했어? 저녁은 먹었고? … 식탁 위 5,000원 삼립호빵 4개입",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-21-mini-heater",
       "date": "2026-12-21",
