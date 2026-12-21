@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-22T08:07:00+09:00",
+  "updatedAt": "2026-12-22T08:45:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-22-dailyfarm-peach",
+      "date": "2026-12-22",
+      "category": "식품",
+      "product": "데일리팜 겨울 하우스 복숭아 (설아·설리 등)",
+      "coupangUrl": "https://naver.me/xeFe8Dln",
+      "youtubeUrl": "https://youtube.com/shorts/o9qOlnUcjaM",
+      "time": "08:44",
+      "brand": "데일리팜",
+      "originalPrice": null,
+      "price": 24800,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "어? 12월에 웬 복숭아야? … 한겨울 식탁 위 24,800원 겨울 하우스 복숭아",
+      "store": "네이버"
+    },
     {
       "id": "2026-12-22-samlip-hoppang",
       "date": "2026-12-22",
