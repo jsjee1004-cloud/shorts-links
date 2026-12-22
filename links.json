@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-22T08:45:00+09:00",
+  "updatedAt": "2026-12-23T08:27:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-23-duplex-humidifier",
+      "date": "2026-12-23",
+      "category": "생활가전",
+      "product": "듀플렉스 무드등 초음파 통세척 가습기 3.5L DP-G50UH",
+      "coupangUrl": "https://naver.me/xHEve1AL",
+      "youtubeUrl": "https://youtube.com/shorts/o1sFS9pHSaw",
+      "time": "08:16",
+      "brand": "듀플렉스",
+      "originalPrice": null,
+      "price": 23800,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "아침마다 목이 칼칼 … 상부급수 3.5L 무드등 가습기 23,800원대",
+      "store": "네이버"
+    },
     {
       "id": "2026-12-22-dailyfarm-peach",
       "date": "2026-12-22",
