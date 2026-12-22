@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-23T08:27:00+09:00",
+  "updatedAt": "2026-12-23T08:50:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-23-daecheon-gim",
+      "date": "2026-12-23",
+      "category": "식품",
+      "product": "대천김 곱창 캔김 4p, 1세트 (30g×4캔·120g)",
+      "coupangUrl": "https://link.coupang.com/a/jGhhWuNxU4",
+      "youtubeUrl": "https://youtube.com/shorts/Bjo8wmtMrGU",
+      "time": "08:42",
+      "brand": "대천김",
+      "originalPrice": null,
+      "price": 21000,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "어서 와. 오늘 반찬이 김치밖에 없는데 어떡해. … 김치밖에 없던 12월 밥상 구한 21,000원 대천김 곱창 캔김 4p 선물세트",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-23-duplex-humidifier",
       "date": "2026-12-23",
