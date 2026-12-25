@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-24T08:40:00+09:00",
+  "updatedAt": "2026-12-25T09:37:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-25-krisome-toothbrush",
+      "date": "2026-12-25",
+      "category": "생활가전",
+      "product": "크리썸 AI 스마트 케어 칫솔 살균기, CRE-A001, 화이트",
+      "coupangUrl": "https://link.coupang.com/a/jHCDhyfwia",
+      "youtubeUrl": "https://youtube.com/shorts/pW2tWK7Sd9I",
+      "time": "09:37",
+      "brand": "크리썸",
+      "originalPrice": null,
+      "price": 29500,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "아침마다 칫솔이 축축해서… 벽에 하나 붙였어요 | 29,500원 크리썸 칫솔 살균기",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-24-osulloc-tea",
       "date": "2026-12-24",
