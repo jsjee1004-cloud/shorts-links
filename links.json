@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-25T09:37:00+09:00",
+  "updatedAt": "2026-12-25T10:02:00+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-25-drg-cleansing",
+      "date": "2026-12-25",
+      "category": "뷰티",
+      "product": "닥터지 약산성 클렌징 젤 폼, 300ml, 2개",
+      "coupangUrl": "https://link.coupang.com/a/jJe0NJ6gZo",
+      "youtubeUrl": "https://youtube.com/shorts/5MF_Qez03TM",
+      "time": "10:02",
+      "brand": "닥터지",
+      "originalPrice": null,
+      "price": 27440,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "겨울 세수 후 얼굴 당겨서 바꾼 약산성 젤 폼, 300ml 두 통 27,440원",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-25-krisome-toothbrush",
       "date": "2026-12-25",
