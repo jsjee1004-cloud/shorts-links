@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-31T07:47:45+09:00",
+  "updatedAt": "2026-12-31T08:48:51+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2026-12-30-downy-whitetea-v2",
+      "date": "2026-12-30",
+      "category": "생활가전",
+      "product": "다우니 호텔 컬렉션 화이트티 초고농축 섬유유연제 본품, 1.05L, 3개",
+      "coupangUrl": "https://link.coupang.com/a/jOtfdSLePl",
+      "youtubeUrl": "https://youtube.com/shorts/fmkpCNz4qUA",
+      "time": "08:31",
+      "brand": "다우니",
+      "originalPrice": 21700,
+      "price": 18350,
+      "discount": 15,
+      "wowPrice": null,
+      "hook": "호텔 수건 냄새, 집에서? 다우니 화이트티 1.05L 3통 18,350원",
+      "store": "쿠팡"
+    },
     {
       "id": "2026-12-30-bullsone-airfilter",
       "date": "2026-12-30",
