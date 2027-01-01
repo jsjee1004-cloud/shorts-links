@@ -5,7 +5,7 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2026-12-31T13:04:28+09:00",
+  "updatedAt": "2027-01-01T09:14:53+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
     {
@@ -23,6 +23,22 @@
       "wowPrice": null,
       "hook": "멸치·다시마 1시간 대신 EASY CUT 1포 3초, 모스스토리 분말육수 10,900원",
       "store": "네이버"
+    },
+    {
+      "id": "2026-12-31-samdasoo",
+      "date": "2026-12-31",
+      "category": "식품",
+      "product": "제주삼다수 그린 무라벨, 2L, 6개",
+      "coupangUrl": "https://link.coupang.com/a/jU4fF0VFAq",
+      "youtubeUrl": "https://youtube.com/shorts/dVobXCoqZjU",
+      "time": "09:07",
+      "brand": "제주삼다수",
+      "originalPrice": null,
+      "price": 6480,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "라벨 떼느라 씨름? 무라벨 한 번에 쏙, 제주삼다수 그린 무라벨 6,480원",
+      "store": "쿠팡"
     },
     {
       "id": "2026-12-30-downy-whitetea-v2",
