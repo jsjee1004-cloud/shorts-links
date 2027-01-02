@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2027-01-02T09:11:47+09:00",
+  "updatedAt": "2027-01-02T13:24:05+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2027-01-02-pringles-original",
+      "date": "2027-01-02",
+      "category": "식품",
+      "product": "프링글스 오리지날 110g × 6개",
+      "coupangUrl": "https://link.coupang.com/a/jYfOviReTc",
+      "youtubeUrl": "https://youtube.com/shorts/VoU1ACEWGxo",
+      "time": "13:19",
+      "brand": "프링글스",
+      "originalPrice": null,
+      "price": 10620,
+      "discount": null,
+      "wowPrice": null,
+      "hook": "\"편의점 프링글스, 한 통만 사지 마세요\" 프링글스 오리지날 110g×6개 10,620원 (한 통 1,770원)",
+      "store": "쿠팡"
+    },
     {
       "id": "2027-01-02-lactoon-probiotics",
       "date": "2027-01-02",
