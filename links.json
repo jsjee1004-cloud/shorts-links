@@ -5,9 +5,25 @@
     "url": "https://www.youtube.com/@JSKim84",
     "tagline": "직접 써본 생활 아이템만, 매일 하나씩 소개합니다."
   },
-  "updatedAt": "2027-01-01T09:14:53+09:00",
+  "updatedAt": "2027-01-02T09:11:47+09:00",
   "priceNotice": "가격은 게시일 기준이며, 지금은 달라졌을 수 있습니다. 결제 전 판매처에서 최종 가격을 확인해 주세요.",
   "items": [
+    {
+      "id": "2027-01-02-lactoon-probiotics",
+      "date": "2027-01-02",
+      "category": "건강",
+      "product": "락토온 서울약사신협 프로바이오틱스 생유산균 2.5g 100포",
+      "coupangUrl": "https://naver.me/xxoMjVei",
+      "youtubeUrl": "https://youtube.com/shorts/gR1fePVUn3w",
+      "time": "09:02",
+      "brand": "락토온",
+      "originalPrice": 18500,
+      "price": 17500,
+      "discount": 5,
+      "wowPrice": null,
+      "hook": "\"한 번에 다 드시면 안 됩니다\" 락토온 생유산균 100포 17,500원 (1포 175원)",
+      "store": "네이버"
+    },
     {
       "id": "2026-12-31-mosstory-broth",
       "date": "2026-12-31",
